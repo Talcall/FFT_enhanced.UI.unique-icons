@@ -171,7 +171,7 @@ public class Mod : ModBase // <= Do not Remove.
             _logger.WriteLine($"getting icon from NXD: [{row}]", Color.LightBlue);
             icon_id = (row.GetInt32(4));
         }
-        if (40 >= icon_id && icon_id >= 28)
+        if (45 >= icon_id && icon_id >= 28)
         {
             _logger.WriteLine($"Getting modded Icon [{icon_id}]", Color.LightBlue);
             return j_fGetJobCommandIconPath_func(a1, icon_id, 256);
